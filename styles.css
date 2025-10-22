@@ -1,0 +1,67 @@
+/* ==== Background Halaman ==== */
+body {
+  height: 100vh;
+  margin: 0;
+  background: linear-gradient(180deg, #ff5959, #5f3bff);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Poppins", sans-serif;
+}
+
+/* ==== Container Kalkulator ==== */
+.kalkulator {
+  width: 350px;
+  height: 460px;
+  background: rgba(255, 255, 255, 0.25);
+  backdrop-filter: blur(15px);
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* ==== Input Display ==== */
+#display {
+  width: 80%;
+  height: 50px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  font-size: 20px;
+  text-align: right;
+  padding: 10px;
+  margin-bottom: 15px;
+  background-color: #fff;
+  box-shadow: inset 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+/* ==== Tombol ==== */
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+button {
+  width: 60px;
+  height: 60px;
+  font-size: 18px;
+  border: none;
+  border-radius: 10px;
+  background-color: #fff;
+  box-shadow: 2px 4px 8px rgba(0, 0, 0, 0.15);
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+button:hover {
+  transform: scale(1.05);
+  box-shadow: 2px 4px 12px rgba(0, 0, 0, 0.25);
+}
+
+button svg {
+  vertical-align: middle;
+}
